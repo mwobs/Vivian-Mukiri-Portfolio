@@ -62,8 +62,8 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
         "A responsive personal portfolio showcasing my background, technical skills, projects, and experience through a modern interface with interactive elements.",
       image: "/projects/project5.png",
       tags: ["React", "JavaScript", "Tailwind CSS", "Vite"],
-      link: "#",
-      github: "#",
+      link: "https://vivian-mukiri-portfolio.vercel.app/",
+      github: "https://github.com/mwobs/Vivian-Mukiri-Portfolio",
     },
   ];
 
