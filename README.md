@@ -1,14 +1,18 @@
 # Vivian Mukiri | Personal Portfolio
 
-\<p align="center">
-&#x20; \<img src="public/projects/project5.png" alt="Vivian Mukiri Portfolio Preview" width="100%">
-\</p>
+<p align="center">
+  <img src="public/projects/project5.png" alt="Vivian Mukiri Portfolio Preview" width="100%">
+</p>
 
-\<p align="center">   A personal portfolio showcasing my work in Software Development, IT Support, Networking, and Geographic Information Systems (GIS). \</p>
+<p align="center">
+  A personal portfolio showcasing my work in Software Development, IT Support, Networking, and Geographic Information Systems (GIS).
+</p>
 
-\<p align="center">   \<a href="[https://vivian-mukiri-portfolio.vercel.app/](https://vivian-mukiri-portfolio.vercel.app/)">Live Portfolio\</a> •   \<a href="[https://github.com/mwobs](https://github.com/mwobs)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/vivian-mukiri-28203b234/](https://www.linkedin.com/in/vivian-mukiri-28203b234/)">LinkedIn\</a> \</p>
-
----
+<p align="center">
+  <a href="https://vivian-mukiri-portfolio.vercel.app/">Live Portfolio</a> •
+  <a href="https://github.com/mwobs">GitHub</a> •
+  <a href="https://www.linkedin.com/in/vivian-mukiri-28203b234/">LinkedIn</a>
+</p>
 
 ## About Me
 
